@@ -1,0 +1,19 @@
+test,difficulty,size,method,nodes,time_ms,cost,optimal
+T1_tiny,very easy,3x3,BFS,8,0.014,4,yes
+T1_tiny,very easy,3x3,A* (Manhattan),5,0.011,4,yes
+T1_tiny,very easy,3x3,A* (Euclidean),6,0.013,4,yes
+T2_two_routes,easy,7x8,BFS,35,0.065,17,yes
+T2_two_routes,easy,7x8,A* (Manhattan),25,0.060,17,yes
+T2_two_routes,easy,7x8,A* (Euclidean),30,0.073,17,yes
+T3_medium,medium,15x15,BFS,149,0.295,32,yes
+T3_medium,medium,15x15,A* (Manhattan),73,0.209,32,yes
+T3_medium,medium,15x15,A* (Euclidean),98,0.275,32,yes
+T4_large,hard,30x30,BFS,605,1.234,62,yes
+T4_large,hard,30x30,A* (Manhattan),291,1.042,62,yes
+T4_large,hard,30x30,A* (Euclidean),491,1.469,62,yes
+T5_u_trap,hard (trap),15x21,BFS,282,0.595,29,yes
+T5_u_trap,hard (trap),15x21,A* (Manhattan),161,0.485,29,yes
+T5_u_trap,hard (trap),15x21,A* (Euclidean),247,0.807,29,yes
+T6_no_path,unsolvable,10x10,BFS,95,0.201,-,no solution
+T6_no_path,unsolvable,10x10,A* (Manhattan),95,0.319,-,no solution
+T6_no_path,unsolvable,10x10,A* (Euclidean),95,0.277,-,no solution
